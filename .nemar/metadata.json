@@ -1,0 +1,93 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Fan, Chaofei": {
+      "orcid": "0000-0002-2549-548X",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Hahn, Nick": {},
+    "Kamdar, Foram": {},
+    "Avansino, Donald": {},
+    "Wilson, Guy": {},
+    "Hochberg, Leigh": {},
+    "Shenoy, Krishna": {},
+    "Henderson, Jaimie": {},
+    "Willett, Francis": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.hqbzkh1p6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.52202/075280-1831",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001439",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001439",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Plug and play stability for intracortical brain-computer interfaces: A one-year demonstration of seamless brain-to-text communication",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "2.00 GB (63 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS iEEG derivative dataset of preprocessed intracortical neural features from participant T5 in the BrainGate2 clinical trial. Features are 20 ms binned threshold crossings from 192 Utah-array channels, recorded over one year of attempted handwriting for brain-to-text communication. It comprises 31 sessions (1315 sentence trials, about 15.5 hours) with sentence cues and decoded outputs, supporting research on the long-term stability of intracortical brain-computer interfaces.",
+  "methods_description": "Neural threshold-crossing features were extracted from 30 kHz intracortical recordings made with 192 channels of Utah arrays. Features were binned at 20 ms (50 Hz) and exported as BrainVision files with sentence cues and decoded outputs in events files. Sessions comprise seed model training data and online evaluation with and without recalibration.",
+  "keywords": [
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "handwriting decoding"
+    },
+    {
+      "term": "brain-to-text communication"
+    },
+    {
+      "term": "BrainGate2"
+    },
+    {
+      "term": "iEEG"
+    }
+  ],
+  "source_hash": "a8ffcdc9104896fb96b25d5760d17616087acdccd466de9b16bacb0269528f12"
+}
