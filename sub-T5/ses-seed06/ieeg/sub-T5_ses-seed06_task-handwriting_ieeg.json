@@ -1,0 +1,15 @@
+{
+  "TaskName": "handwriting",
+  "TaskDescription": "Attempted handwriting brain-to-text task (seed condition) by BrainGate2 participant T5.",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingDuration": 4936.04,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 192,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

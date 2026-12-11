@@ -1,0 +1,25 @@
+{
+  "onset": {
+    "Description": "Trial start in concatenated session recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Trial duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Handwriting session condition (seed, recalibration, or no_recalibration)"
+  },
+  "block_id": {
+    "Description": "Block index within session"
+  },
+  "sentence_cue": {
+    "Description": "Prompted sentence cue"
+  },
+  "rnn_decoded": {
+    "Description": "Raw RNN character-level decoded text (online evaluation)"
+  },
+  "lm_decoded": {
+    "Description": "Language-model rescored decoded text (online evaluation)"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "Name": "Plug and play stability for intracortical brain-computer interfaces: A one-year demonstration of seamless brain-to-text communication",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Fan, Chaofei",
+    "Hahn, Nick",
+    "Kamdar, Foram",
+    "Avansino, Donald",
+    "Wilson, Guy",
+    "Hochberg, Leigh",
+    "Shenoy, Krishna",
+    "Henderson, Jaimie",
+    "Willett, Francis"
+  ],
+  "Acknowledgements": "We thank participant T5 and caregivers as part of the BrainGate2 clinical trial.",
+  "HowToAcknowledge": "Please cite Fan et al. (2023), NeurIPS (doi:10.52202/075280-1831) and Dryad doi:10.5061/dryad.hqbzkh1p6.",
+  "EthicsApprovals": [
+    "This study includes data from clinical trial participant T5, who is part of the BrainGate2 pilot clinical trial. This study was conducted under an FDA investigational device exemption, with institutional review board approval (see details in Supplement)."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "CORP 192-channel Utah-array handwriting feature pipeline (Fan et al., 2023)",
+      "Description": "20 ms binned neural threshold-crossing features extracted from 30 kHz intracortical recordings of participant T5."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.hqbzkh1p6",
+      "DOI": "10.5061/dryad.hqbzkh1p6",
+      "Version": "4"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.hqbzkh1p6",
+    "https://doi.org/10.52202/075280-1831",
+    "https://arxiv.org/abs/2311.03611",
+    "https://github.com/cffan/CORP"
+  ]
+}
