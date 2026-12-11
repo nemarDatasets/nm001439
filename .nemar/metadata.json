@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Plug and play stability for intracortical brain-computer interfaces: A one-year demonstration of seamless brain-to-text communication",
+  "description": "A BIDS iEEG derivative of intracortical recordings from participant T5 in the BrainGate2 clinical trial, who used a brain-computer interface for brain-to-text communication over one year. It contains 20 ms binned neural threshold-crossing features from 192 Utah-array channels across 31 sessions and 1315 sentence trials (about 15.5 hours). Sentence cues and decoded outputs are provided as events, supporting research on the long-term stability of intracortical BCIs.",
+  "methods_description": "Neural signals were recorded at 30 kHz from 192-channel Utah arrays and reduced to 20 ms (50 Hz) threshold-crossing features. Sessions were exported as BrainVision files with sentence cues and decoded outputs in events files. The sessions comprise seed model training data and online evaluation data, with and without recalibration.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Fan, Chaofei": {
       "orcid": "0000-0002-2549-548X",
@@ -21,6 +26,29 @@
     "Henderson, Jaimie": {},
     "Willett, Francis": {}
   },
+  "keywords": [
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "brain-to-text communication"
+    },
+    {
+      "term": "BrainGate2"
+    },
+    {
+      "term": "handwriting decoding"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.hqbzkh1p6",
@@ -43,52 +71,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Plug and play stability for intracortical brain-computer interfaces: A one-year demonstration of seamless brain-to-text communication",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "2.00 GB (63 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".tsv",
     ".vhdr",
     ".vmrk"
   ],
-  "description": "A BIDS iEEG derivative dataset of preprocessed intracortical neural features from participant T5 in the BrainGate2 clinical trial. Features are 20 ms binned threshold crossings from 192 Utah-array channels, recorded over one year of attempted handwriting for brain-to-text communication. It comprises 31 sessions (1315 sentence trials, about 15.5 hours) with sentence cues and decoded outputs, supporting research on the long-term stability of intracortical brain-computer interfaces.",
-  "methods_description": "Neural threshold-crossing features were extracted from 30 kHz intracortical recordings made with 192 channels of Utah arrays. Features were binned at 20 ms (50 Hz) and exported as BrainVision files with sentence cues and decoded outputs in events files. Sessions comprise seed model training data and online evaluation with and without recalibration.",
-  "keywords": [
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "intracortical recording"
-    },
-    {
-      "term": "Utah array"
-    },
-    {
-      "term": "handwriting decoding"
-    },
-    {
-      "term": "brain-to-text communication"
-    },
-    {
-      "term": "BrainGate2"
-    },
-    {
-      "term": "iEEG"
-    }
-  ],
-  "source_hash": "a8ffcdc9104896fb96b25d5760d17616087acdccd466de9b16bacb0269528f12",
-  "name": "Plug and play stability for intracortical brain-computer interfaces: A one-year demonstration of seamless brain-to-text communication"
+  "source_hash": "b549ea0ec83c6e7617fc627a69deac6cd10cceff846de12695de8783479407bb"
 }
