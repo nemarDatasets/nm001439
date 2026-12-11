@@ -89,5 +89,6 @@
       "term": "iEEG"
     }
   ],
-  "source_hash": "a8ffcdc9104896fb96b25d5760d17616087acdccd466de9b16bacb0269528f12"
+  "source_hash": "a8ffcdc9104896fb96b25d5760d17616087acdccd466de9b16bacb0269528f12",
+  "name": "Plug and play stability for intracortical brain-computer interfaces: A one-year demonstration of seamless brain-to-text communication"
 }
