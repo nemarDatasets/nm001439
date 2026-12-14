@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Plug and play stability for intracortical brain-computer interfaces: A one-year demonstration of seamless brain-to-text communication",
-  "description": "A BIDS iEEG derivative of intracortical recordings from participant T5 in the BrainGate2 clinical trial, who used a brain-computer interface for brain-to-text communication over one year. It contains 20 ms binned neural threshold-crossing features from 192 Utah-array channels across 31 sessions and 1315 sentence trials (about 15.5 hours). Sentence cues and decoded outputs are provided as events, supporting research on the long-term stability of intracortical BCIs.",
-  "methods_description": "Neural signals were recorded at 30 kHz from 192-channel Utah arrays and reduced to 20 ms (50 Hz) threshold-crossing features. Sessions were exported as BrainVision files with sentence cues and decoded outputs in events files. The sessions comprise seed model training data and online evaluation data, with and without recalibration.",
+  "description": "A BIDS iEEG derivative dataset of preprocessed intracortical neural features from participant T5 in the BrainGate2 clinical trial, recorded with 192-channel Utah arrays over one year. It contains 20 ms binned threshold-crossing features from 31 sessions (1,315 sentence trials, about 15.5 hours) with sentence cues and decoded outputs. The data support research on stable, plug-and-play intracortical brain-computer interfaces for brain-to-text communication.",
+  "methods_description": "Neural threshold-crossing features were extracted from 30 kHz intracortical recordings of participant T5 using 192-channel Utah arrays and binned at 20 ms (50 Hz). Session .mat files were exported as BrainVision iEEG files in IEEE_FLOAT_32 format, with sentence cues and decoded outputs stored in events.tsv files.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,10 +28,13 @@
   },
   "keywords": [
     {
-      "term": "brain-computer interface"
+      "term": "intracortical recording"
     },
     {
-      "term": "intracortical recording"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "iEEG"
@@ -40,13 +43,13 @@
       "term": "Utah array"
     },
     {
+      "term": "handwriting decoding"
+    },
+    {
       "term": "brain-to-text communication"
     },
     {
       "term": "BrainGate2"
-    },
-    {
-      "term": "handwriting decoding"
     }
   ],
   "related_identifiers": [
@@ -86,7 +89,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "b549ea0ec83c6e7617fc627a69deac6cd10cceff846de12695de8783479407bb"
+  "source_hash": "7386c44dcadc991fa73bbc311e08c777ea441b7533bd4c7b3d50a441be165da3"
 }
