@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001439-blue)](https://doi.org/10.82901/nemar.nm001439)
+
 # Plug and play stability for intracortical brain-computer interfaces: A one-year demonstration of seamless brain-to-text communication
 
 ## What This Dataset Is
